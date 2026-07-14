@@ -1,0 +1,10 @@
+.idea/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.xlsx
+*.csv
+*.docx
+chrome.exe
